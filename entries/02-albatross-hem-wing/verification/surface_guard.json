@@ -1,0 +1,42 @@
+{
+  "status": "coverage-checked",
+  "source_sha256": "e2807659051f7f82e055fb57d92c2166da080f16cf4a532f0d235ad84738893a",
+  "planes": [
+    {
+      "physical_m2": 0.026837914652999995,
+      "applied_m2": 0.026837914653000002,
+      "duplicate_m2": 0.0,
+      "mismatch_m2": 3.0820784564820116e-11,
+      "tolerance_m2": 2.6837914652999995e-06,
+      "ok": true
+    },
+    {
+      "physical_m2": 0.026837914652999995,
+      "applied_m2": 0.026837914653000002,
+      "duplicate_m2": 0.0,
+      "mismatch_m2": 3.0820789168184785e-11,
+      "tolerance_m2": 2.6837914652999995e-06,
+      "ok": true
+    }
+  ],
+  "force_partitions": [
+    [
+      {
+        "physical_m2": 0.026837914652999995,
+        "applied_m2": 0.026837914653000002,
+        "duplicate_m2": 3.469446951953614e-18,
+        "mismatch_m2": 0.0,
+        "tolerance_m2": 2.6837914652999995e-06,
+        "ok": true
+      },
+      {
+        "physical_m2": 0.026837914652999995,
+        "applied_m2": 0.026837914653000002,
+        "duplicate_m2": 3.469446951953614e-18,
+        "mismatch_m2": 0.0,
+        "tolerance_m2": 2.6837914652999995e-06,
+        "ok": true
+      }
+    ]
+  ]
+}

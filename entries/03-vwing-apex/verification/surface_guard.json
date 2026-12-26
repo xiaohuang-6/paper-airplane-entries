@@ -1,0 +1,58 @@
+{
+  "status": "coverage-checked",
+  "source_sha256": "1c1f87e6fed7cf2f1160f72d7322da779089fbf291fe8b8ff4f3fbdadff423a7",
+  "planes": [
+    {
+      "physical_m2": 0.0015803781208806062,
+      "applied_m2": 0.0015803781591565613,
+      "duplicate_m2": 7.891105542438825e-11,
+      "mismatch_m2": 4.0635100526062794e-11,
+      "tolerance_m2": 1.5803781208806062e-07,
+      "ok": true
+    },
+    {
+      "physical_m2": 0.009492265660514185,
+      "applied_m2": 0.009492265534351731,
+      "duplicate_m2": 0.0,
+      "mismatch_m2": 1.4433348497391284e-10,
+      "tolerance_m2": 9.492265660514185e-07,
+      "ok": true
+    },
+    {
+      "physical_m2": 0.00949226564560398,
+      "applied_m2": 0.009492265534351731,
+      "duplicate_m2": 0.0,
+      "mismatch_m2": 1.0779038260382533e-10,
+      "tolerance_m2": 9.49226564560398e-07,
+      "ok": true
+    }
+  ],
+  "force_partitions": [
+    [
+      {
+        "physical_m2": 0.0015803781208806062,
+        "applied_m2": 0.0015803781591565613,
+        "duplicate_m2": 7.891105455702652e-11,
+        "mismatch_m2": 4.0635100526062794e-11,
+        "tolerance_m2": 1.5803781208806062e-07,
+        "ok": true
+      },
+      {
+        "physical_m2": 0.009492265660514185,
+        "applied_m2": 0.009492265534351736,
+        "duplicate_m2": 0.0,
+        "mismatch_m2": 1.115523851720467e-10,
+        "tolerance_m2": 9.492265660514185e-07,
+        "ok": true
+      },
+      {
+        "physical_m2": 0.00949226564560398,
+        "applied_m2": 0.009492265534351733,
+        "duplicate_m2": 0.0,
+        "mismatch_m2": 6.006902688747342e-11,
+        "tolerance_m2": 9.49226564560398e-07,
+        "ok": true
+      }
+    ]
+  ]
+}

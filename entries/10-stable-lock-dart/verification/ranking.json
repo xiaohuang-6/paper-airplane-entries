@@ -1,0 +1,61 @@
+{
+  "schema": "paper-airplanes:ranking-v1",
+  "ranking_seed": "openphysics-paper-airplane/ranking-v1",
+  "ranking_draws": 10,
+  "source_sha256": "14636fc42c7a48da8f2c0a3fd34ce0a3a54f1c8d2ecc06e9640c61edda35ac19",
+  "status": "ranked",
+  "distances_m": [
+    46.58153098477164,
+    47.28688611006151,
+    46.4216024450146,
+    46.84634974911193,
+    48.255339817144446,
+    44.18481719866529,
+    43.96278736680411,
+    45.920600596958714,
+    48.36270422608387,
+    46.64543895100815
+  ],
+  "mean_m": 46.446805744562425,
+  "model_validity": {
+    "version": "paper-v1.0-validity-1",
+    "outside_validity_fractions": [
+      0.5040857690857193,
+      0.4786147222522608,
+      0.48895522472147823,
+      0.5129214302653355,
+      0.5089312644412962,
+      0.4782520961485221,
+      0.4834224685116702,
+      0.4693399866529379,
+      0.5593181110194052,
+      0.4942922624777416
+    ],
+    "high_alpha_fractions": [
+      0.5040857690857193,
+      0.4786147222522608,
+      0.48895522472147823,
+      0.5129214302653355,
+      0.5089312644412962,
+      0.4782520961485221,
+      0.4834224685116702,
+      0.4693399866529379,
+      0.5593181110194052,
+      0.4942922624777416
+    ],
+    "spanwise_flow_fractions": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mean_outside_validity_fraction": 0.49781333355763674,
+    "advisory": "Advisory only: reported for information. It never holds, unranks or changes a score. Shape eligibility (tools/shape_guard.py) is the only hold mechanism."
+  }
+}

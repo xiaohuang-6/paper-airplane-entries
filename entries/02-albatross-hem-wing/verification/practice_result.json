@@ -1,0 +1,48 @@
+{
+  "status": "scored",
+  "source_sha256": "e2807659051f7f82e055fb57d92c2166da080f16cf4a532f0d235ad84738893a",
+  "distances_m": [
+    82.42795871975517,
+    69.78673731596461,
+    79.22732770687259,
+    72.29272598050954,
+    73.68245362476316
+  ],
+  "mean_m": 75.48344066957301,
+  "score_m": 75.48344066957301,
+  "model_validity": {
+    "version": "paper-v1.0-validity-1",
+    "alpha_limit_deg": 20.0,
+    "sweep_limit_deg": 60.0,
+    "spanwise_area_fraction": 0.5,
+    "flights": [
+      {
+        "high_alpha_fraction": 0.8759072779899817,
+        "spanwise_flow_fraction": 0.9999999999999998,
+        "outside_validity_fraction": 0.9999999999999998
+      },
+      {
+        "high_alpha_fraction": 0.93790605501917,
+        "spanwise_flow_fraction": 1.0,
+        "outside_validity_fraction": 1.0
+      },
+      {
+        "high_alpha_fraction": 0.8883213040776685,
+        "spanwise_flow_fraction": 0.9999999999999998,
+        "outside_validity_fraction": 0.9999999999999998
+      },
+      {
+        "high_alpha_fraction": 0.9156219945669557,
+        "spanwise_flow_fraction": 1.0,
+        "outside_validity_fraction": 1.0
+      },
+      {
+        "high_alpha_fraction": 0.9068482125638455,
+        "spanwise_flow_fraction": 0.9999999999999999,
+        "outside_validity_fraction": 0.9999999999999999
+      }
+    ],
+    "mean_outside_validity_fraction": 0.9999999999999998,
+    "advisory": "Advisory only: reported for information. It never holds, unranks or changes a score. Shape eligibility (tools/shape_guard.py) is the only hold mechanism."
+  }
+}

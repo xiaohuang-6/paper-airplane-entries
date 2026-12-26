@@ -1,0 +1,15 @@
+{
+  "status": "eligible",
+  "source_sha256": "7e43ad2133aa4c839cdefcc43101fd74da7a766f96de50ad9e1c58c176897687",
+  "geometry": {
+    "hull_cm2": 424.2157539169984,
+    "length_mm": 267.9680533002841,
+    "width_mm": 50.393373275946786,
+    "depth_mm": 34.72451528513664,
+    "alignment": 0.5932150476719893,
+    "flags": []
+  },
+  "reasons": [],
+  "leaderboard": "may be ranked",
+  "note": "Within the shape range of the thin-wing flight model."
+}

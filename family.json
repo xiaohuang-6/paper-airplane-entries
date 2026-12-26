@@ -1,0 +1,307 @@
+[
+  {
+    "number": 1,
+    "slug": "01-albatross-vwing-winglets",
+    "name": "V-Wing Upturned Winglets #01",
+    "family": "vwing_winglet",
+    "design_file": "entries/01-albatross-vwing-winglets/design.json",
+    "guide_file": "entries/01-albatross-vwing-winglets/GUIDE.md",
+    "diagram_file": "entries/01-albatross-vwing-winglets/diagram.svg",
+    "source_sha256": "077c8789e58fbdd3336ab6b2e06010a8ac43bef49eec43ed48ca6ba7774965a9",
+    "params": {
+      "wing_root_slope_deg": "6.5748 deg",
+      "keel_hinge_offset_mm": "0.5243 mm",
+      "dihedral_deg": "0.4857 deg",
+      "rear_cut_length_mm": "207.7876 mm",
+      "nose_fold_line_mm": "52.7711 mm",
+      "winglet_span_offset_mm": "80.0473 mm",
+      "winglet_upturn_deg": "11.0562 deg"
+    },
+    "launch": {
+      "speed_m_s": 40.0,
+      "elevation_deg": 26.3589,
+      "pitch_deg": 31.5008,
+      "roll_deg": 0.0,
+      "yaw_deg": 0.0
+    },
+    "ranking_mean_m": 101.60871976173327,
+    "practice_mean_m": 101.39191295846183,
+    "shape_check": "eligible",
+    "surface_guard": "coverage-checked",
+    "surface_planes_ok": true,
+    "model_validity_mean": 0.0,
+    "mass_g": 3.4908
+  },
+  {
+    "number": 2,
+    "slug": "02-albatross-hem-wing",
+    "name": "Albatross Hem Flying Wing #02",
+    "family": "albatross",
+    "design_file": "entries/02-albatross-hem-wing/design.json",
+    "guide_file": "entries/02-albatross-hem-wing/GUIDE.md",
+    "diagram_file": "entries/02-albatross-hem-wing/diagram.svg",
+    "source_sha256": "e2807659051f7f82e055fb57d92c2166da080f16cf4a532f0d235ad84738893a",
+    "params": {
+      "trimmed_chord_mm": "199.7975 mm",
+      "hem_strip_width_mm": "6.3569 mm (\u00d73 folds)",
+      "centerline_dihedral_deg": "20.0305 deg",
+      "orientation": "landscape (297 mm span)"
+    },
+    "launch": {
+      "speed_m_s": 40.0,
+      "elevation_deg": 40.6608,
+      "pitch_deg": 53.9951,
+      "roll_deg": 0.0,
+      "yaw_deg": 0.0
+    },
+    "ranking_mean_m": 79.63660699272745,
+    "practice_mean_m": 75.48344066957301,
+    "shape_check": "eligible",
+    "surface_guard": "coverage-checked",
+    "surface_planes_ok": true,
+    "model_validity_mean": 1.0,
+    "mass_g": 4.7472
+  },
+  {
+    "number": 3,
+    "slug": "03-vwing-apex",
+    "name": "V-Wing Apex #03",
+    "family": "vwing",
+    "design_file": "entries/03-vwing-apex/design.json",
+    "guide_file": "entries/03-vwing-apex/GUIDE.md",
+    "diagram_file": "entries/03-vwing-apex/diagram.svg",
+    "source_sha256": "1c1f87e6fed7cf2f1160f72d7322da779089fbf291fe8b8ff4f3fbdadff423a7",
+    "params": {
+      "wing_root_slope_deg": "7.1465 deg",
+      "keel_hinge_offset_mm": "0.1032 mm",
+      "dihedral_deg": "0.1779 deg",
+      "rear_cut_length_mm": "210.3524 mm",
+      "nose_fold_line_mm": "52.3986 mm"
+    },
+    "launch": {
+      "speed_m_s": 40.0,
+      "elevation_deg": 23.3792,
+      "pitch_deg": 30.4488,
+      "roll_deg": 0.0,
+      "yaw_deg": 0.0
+    },
+    "ranking_mean_m": 78.29812890264417,
+    "practice_mean_m": 60.63725245861728,
+    "shape_check": "eligible",
+    "surface_guard": "coverage-checked",
+    "surface_planes_ok": true,
+    "model_validity_mean": 0.0,
+    "mass_g": 3.5339
+  },
+  {
+    "number": 4,
+    "slug": "04-basic-dart-hyper",
+    "name": "Basic Dart Hyper #04",
+    "family": "basicdart",
+    "design_file": "entries/04-basic-dart-hyper/design.json",
+    "guide_file": "entries/04-basic-dart-hyper/GUIDE.md",
+    "diagram_file": "entries/04-basic-dart-hyper/diagram.svg",
+    "source_sha256": "7e43ad2133aa4c839cdefcc43101fd74da7a766f96de50ad9e1c58c176897687",
+    "params": {
+      "wing_root_slope_deg": "14.1829 deg",
+      "keel_hinge_offset_mm": "0.0103 mm",
+      "dihedral_deg": "0.0 deg",
+      "sheet": "uncut A4 (210 \u00d7 297 mm)"
+    },
+    "launch": {
+      "speed_m_s": 40.0,
+      "elevation_deg": 35.8237,
+      "pitch_deg": 39.8002,
+      "roll_deg": 0.0,
+      "yaw_deg": 0.0
+    },
+    "ranking_mean_m": 76.75231828116978,
+    "practice_mean_m": 67.45437430508866,
+    "shape_check": "eligible",
+    "surface_guard": "coverage-checked",
+    "surface_planes_ok": true,
+    "model_validity_mean": 0.0,
+    "mass_g": 4.9896
+  },
+  {
+    "number": 5,
+    "slug": "05-albatross-fin-wing",
+    "name": "Albatross Fin Flying Wing #05",
+    "family": "albatross_winglet",
+    "design_file": "entries/05-albatross-fin-wing/design.json",
+    "guide_file": "entries/05-albatross-fin-wing/GUIDE.md",
+    "diagram_file": "entries/05-albatross-fin-wing/diagram.svg",
+    "source_sha256": "1c84c491a86533943300e58a7eb7aeebafc2c0c4db7bb9d85bec43d5e413322e",
+    "params": {
+      "trimmed_chord_mm": "183.2046 mm",
+      "hem_strip_width_mm": "7.016 mm (\u00d73 folds)",
+      "centerline_dihedral_deg": "1.7261 deg",
+      "winglet_span_offset_mm": "131.6594 mm",
+      "winglet_upturn_deg": "12.1493 deg"
+    },
+    "launch": {
+      "speed_m_s": 40.0,
+      "elevation_deg": 57.5281,
+      "pitch_deg": 78.3422,
+      "roll_deg": 0.0,
+      "yaw_deg": 0.0
+    },
+    "ranking_mean_m": 69.69587154744976,
+    "practice_mean_m": 66.77049222544282,
+    "shape_check": "eligible",
+    "surface_guard": "coverage-checked",
+    "surface_planes_ok": true,
+    "model_validity_mean": 0.9149715082534297,
+    "mass_g": 4.3529
+  },
+  {
+    "number": 6,
+    "slug": "06-rapier-dihedral",
+    "name": "Rapier High-Dihedral #06",
+    "family": "rapier",
+    "design_file": "entries/06-rapier-dihedral/design.json",
+    "guide_file": "entries/06-rapier-dihedral/GUIDE.md",
+    "diagram_file": "entries/06-rapier-dihedral/diagram.svg",
+    "source_sha256": "ae339b9b35d544b590eb21109c47feec76ae82efd39af78bb00735036b5092f9",
+    "params": {
+      "wing_root_slope_deg": "23.5214 deg",
+      "keel_hinge_offset_mm": "3.7777 mm",
+      "dihedral_deg": "20.9541 deg",
+      "nose_rolls": "11 \u00d7 10 mm leading-edge rolls"
+    },
+    "launch": {
+      "speed_m_s": 40.0,
+      "elevation_deg": 17.7721,
+      "pitch_deg": 28.0272,
+      "roll_deg": 0.0,
+      "yaw_deg": 0.0
+    },
+    "ranking_mean_m": 67.63511223882884,
+    "practice_mean_m": 65.6405192417166,
+    "shape_check": "eligible",
+    "surface_guard": "coverage-checked",
+    "surface_planes_ok": true,
+    "model_validity_mean": 0.0,
+    "mass_g": 4.9896
+  },
+  {
+    "number": 7,
+    "slug": "07-wide-dart-glide",
+    "name": "Wide Dart Glide #07",
+    "family": "widedart",
+    "design_file": "entries/07-wide-dart-glide/design.json",
+    "guide_file": "entries/07-wide-dart-glide/GUIDE.md",
+    "diagram_file": "entries/07-wide-dart-glide/diagram.svg",
+    "source_sha256": "68d02f018a5f75910e4b396b1442d834638c2a334821cd3b10c36f4dbcd188c2",
+    "params": {
+      "wing_root_slope_deg": "13.7574 deg",
+      "keel_hinge_offset_mm": "31.6457 mm",
+      "dihedral_deg": "-4.9472 deg",
+      "sheet": "uncut A4 (210 \u00d7 297 mm)"
+    },
+    "launch": {
+      "speed_m_s": 40.0,
+      "elevation_deg": 33.9134,
+      "pitch_deg": 63.7368,
+      "roll_deg": 0.0,
+      "yaw_deg": 0.0
+    },
+    "ranking_mean_m": 66.46691732228457,
+    "practice_mean_m": 64.7657857811326,
+    "shape_check": "eligible",
+    "surface_guard": "coverage-checked",
+    "surface_planes_ok": true,
+    "model_validity_mean": 0.39488439057349534,
+    "mass_g": 4.9896
+  },
+  {
+    "number": 8,
+    "slug": "08-swallowtail-dart",
+    "name": "Swallowtail Trimmed Dart #08",
+    "family": "swallowdart",
+    "design_file": "entries/08-swallowtail-dart/design.json",
+    "guide_file": "entries/08-swallowtail-dart/GUIDE.md",
+    "diagram_file": "entries/08-swallowtail-dart/diagram.svg",
+    "source_sha256": "f1281c27f386c5a8def6aa85e12f537dc7fa8536ca2c9d139558072c2b128520",
+    "params": {
+      "wing_root_slope_deg": "17.2154 deg",
+      "keel_hinge_offset_mm": "24.4254 mm",
+      "dihedral_deg": "11.2061 deg",
+      "rear_cut_length_mm": "268.7187 mm"
+    },
+    "launch": {
+      "speed_m_s": 40.0,
+      "elevation_deg": 31.9732,
+      "pitch_deg": 27.8964,
+      "roll_deg": 0.0,
+      "yaw_deg": 0.0
+    },
+    "ranking_mean_m": 65.09379767777114,
+    "practice_mean_m": 64.98617854033525,
+    "shape_check": "eligible",
+    "surface_guard": "coverage-checked",
+    "surface_planes_ok": true,
+    "model_validity_mean": 0.12275737940047984,
+    "mass_g": 4.5145
+  },
+  {
+    "number": 9,
+    "slug": "09-raven-lock-dart",
+    "name": "Raven Lock-Fold #09",
+    "family": "raven",
+    "design_file": "entries/09-raven-lock-dart/design.json",
+    "guide_file": "entries/09-raven-lock-dart/GUIDE.md",
+    "diagram_file": "entries/09-raven-lock-dart/diagram.svg",
+    "source_sha256": "eda9e93202607a98ec5c1a350b2a65fb24fda1fe834b6cb7b5f2697e94026ff9",
+    "params": {
+      "wing_root_slope_deg": "6.6874 deg",
+      "keel_hinge_offset_mm": "16.394 mm",
+      "dihedral_deg": "-9.963 deg",
+      "sheet": "uncut A4 (210 \u00d7 297 mm)"
+    },
+    "launch": {
+      "speed_m_s": 40.0,
+      "elevation_deg": 41.4911,
+      "pitch_deg": 51.8769,
+      "roll_deg": 0.0,
+      "yaw_deg": 0.0
+    },
+    "ranking_mean_m": 48.31451451947481,
+    "practice_mean_m": 48.11617553971378,
+    "shape_check": "eligible",
+    "surface_guard": "coverage-checked",
+    "surface_planes_ok": true,
+    "model_validity_mean": 0.0,
+    "mass_g": 4.9896
+  },
+  {
+    "number": 10,
+    "slug": "10-stable-lock-dart",
+    "name": "Stable Lock-Fold #10",
+    "family": "stable",
+    "design_file": "entries/10-stable-lock-dart/design.json",
+    "guide_file": "entries/10-stable-lock-dart/GUIDE.md",
+    "diagram_file": "entries/10-stable-lock-dart/diagram.svg",
+    "source_sha256": "14636fc42c7a48da8f2c0a3fd34ce0a3a54f1c8d2ecc06e9640c61edda35ac19",
+    "params": {
+      "wing_root_slope_deg": "11.3845 deg",
+      "keel_hinge_offset_mm": "19.7478 mm",
+      "dihedral_deg": "9.6942 deg",
+      "sheet": "uncut A4 (210 \u00d7 297 mm)"
+    },
+    "launch": {
+      "speed_m_s": 40.0,
+      "elevation_deg": 26.7736,
+      "pitch_deg": 19.1382,
+      "roll_deg": 0.0,
+      "yaw_deg": 0.0
+    },
+    "ranking_mean_m": 46.446805744562425,
+    "practice_mean_m": 46.42137178592168,
+    "shape_check": "eligible",
+    "surface_guard": "coverage-checked",
+    "surface_planes_ok": true,
+    "model_validity_mean": 0.49781333355763674,
+    "mass_g": 4.9896
+  }
+]

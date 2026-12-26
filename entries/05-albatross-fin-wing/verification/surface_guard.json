@@ -1,0 +1,74 @@
+{
+  "status": "coverage-checked",
+  "source_sha256": "1c84c491a86533943300e58a7eb7aeebafc2c0c4db7bb9d85bec43d5e413322e",
+  "planes": [
+    {
+      "physical_m2": 0.021349446025118398,
+      "applied_m2": 0.021349446025118398,
+      "duplicate_m2": 0.0,
+      "mismatch_m2": 1.4002529649850852e-10,
+      "tolerance_m2": 2.13494460251184e-06,
+      "ok": true
+    },
+    {
+      "physical_m2": 0.0027308224398816,
+      "applied_m2": 0.0027308224398815938,
+      "duplicate_m2": 0.0,
+      "mismatch_m2": 1.0091496894387697e-10,
+      "tolerance_m2": 2.7308224398816e-07,
+      "ok": true
+    },
+    {
+      "physical_m2": 0.0213494460251184,
+      "applied_m2": 0.021349446025118398,
+      "duplicate_m2": 0.0,
+      "mismatch_m2": 1.400253053832944e-10,
+      "tolerance_m2": 2.1349446025118403e-06,
+      "ok": true
+    },
+    {
+      "physical_m2": 0.0027308224398816,
+      "applied_m2": 0.0027308224398815938,
+      "duplicate_m2": 0.0,
+      "mismatch_m2": 1.0091496610741037e-10,
+      "tolerance_m2": 2.7308224398816e-07,
+      "ok": true
+    }
+  ],
+  "force_partitions": [
+    [
+      {
+        "physical_m2": 0.021349446025118398,
+        "applied_m2": 0.021349446025118405,
+        "duplicate_m2": 3.469446951953614e-18,
+        "mismatch_m2": 0.0,
+        "tolerance_m2": 2.13494460251184e-06,
+        "ok": true
+      },
+      {
+        "physical_m2": 0.0027308224398816,
+        "applied_m2": 0.0027308224398815938,
+        "duplicate_m2": 0.0,
+        "mismatch_m2": 0.0,
+        "tolerance_m2": 2.7308224398816e-07,
+        "ok": true
+      },
+      {
+        "physical_m2": 0.0213494460251184,
+        "applied_m2": 0.0213494460251184,
+        "duplicate_m2": 0.0,
+        "mismatch_m2": 0.0,
+        "tolerance_m2": 2.1349446025118403e-06,
+        "ok": true
+      },
+      {
+        "physical_m2": 0.0027308224398816,
+        "applied_m2": 0.0027308224398815938,
+        "duplicate_m2": 0.0,
+        "mismatch_m2": 0.0,
+        "tolerance_m2": 2.7308224398816e-07,
+        "ok": true
+      }
+    ]
+  ]
+}
